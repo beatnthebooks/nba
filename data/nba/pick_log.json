@@ -1120,6 +1120,49 @@
    }
   }
  },
+ "401910063": {
+  "ml|home|": {
+   "first": {
+    "dec": 3.5236,
+    "edge": 2.5,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 27.0
+    },
+    "ts": "2026-11-29T20:43"
+   },
+   "last": {
+    "dec": 3.5236,
+    "edge": 2.5,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 27.0
+    },
+    "ts": "2026-11-29T20:43"
+   },
+   "pick": {
+    "edgeFrom": "gap",
+    "mk": "ml",
+    "model": 2.2,
+    "point": null,
+    "rec": "ml",
+    "side": "home",
+    "src": [
+     "gap",
+     "lean"
+    ],
+    "suggested": false,
+    "text": "Nets to win",
+    "units": 0.75,
+    "why": [
+     "2.5% cheaper than the sportsbooks\u2019 fair price",
+     "our model gives them 22% to win, the market 29%"
+    ]
+   }
+  }
+ },
  "_meta": {
   "started": "2026-10-20T16:40"
  }
